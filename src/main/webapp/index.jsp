@@ -10,13 +10,13 @@
 :root{--ink:#171a20;--muted:#777d87;--paper:#f3f8f3;--line:#dce9dd;--brand:#16834a;--brand2:#0f6338;--shadow:0 14px 44px #191e2312;--max:1220px}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}button,input,select{font:inherit}button,a{-webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}button{cursor:pointer}img{display:block;max-width:100%}.container{width:min(var(--max),calc(100% - 48px));margin:auto}
 .announcement{background:linear-gradient(110deg,#102b1b,#17452a 52%,#102b1b);color:white;text-align:center;padding:17px 14px 15px;display:flex;flex-direction:column;align-items:center;gap:3px;letter-spacing:.04em}.offer-kicker{font-size:9px;font-weight:800;letter-spacing:.2em;color:#bce8c7}.offer-headline{font:800 clamp(29px,5vw,48px)/1.05 Manrope,sans-serif;letter-spacing:-1.8px;color:#fff}.offer-headline span{color:#b7f7c5;text-shadow:0 2px 18px #ffb44c45}.offer-cta{display:inline-flex;align-items:center;gap:8px;margin-top:5px;padding:8px 16px;border-radius:22px;background:#2fa65b;color:#fff;font-size:10px;font-weight:800;letter-spacing:.08em}.offer-cta:hover{background:#218447}.offer-fineprint{font-size:9px;color:#ffffffb8;letter-spacing:.02em}
-header{position:sticky;top:0;z-index:20;background:#f7f6f2e8;backdrop-filter:blur(18px);border-bottom:1px solid #171a2010}.header{height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:10px;font:800 23px Manrope,sans-serif;letter-spacing:-1px;white-space:nowrap}.brand i{background:var(--brand);color:white;border-radius:12px;width:34px;height:34px;display:grid;place-items:center;font-size:15px}.brand em{font-style:normal;color:var(--brand)}nav{display:flex;gap:27px;font-size:12px;font-weight:700;color:#69717a}nav a:hover{color:var(--brand)}.tools{display:flex;align-items:center;gap:9px}.search{height:41px;width:210px;background:white;border:1px solid var(--line);border-radius:25px;display:flex;align-items:center;padding:0 14px;gap:8px;color:#9298a0}.search input{width:100%;border:0;outline:0;background:transparent;font-size:11px}.icon-btn{width:41px;height:41px;border:1px solid var(--line);border-radius:50%;background:white;display:grid;place-items:center;position:relative}.icon-btn:hover{background:var(--ink);color:white}.count{position:absolute;right:-3px;top:-4px;min-width:18px;height:18px;border-radius:20px;background:var(--brand);color:white;font-size:10px;font-weight:800;display:grid;place-items:center;padding:0 4px}.menu{display:none}
+header{position:sticky;top:0;z-index:20;background:#f7f6f2e8;backdrop-filter:blur(18px);border-bottom:1px solid #171a2010}.header{height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:10px;font:800 23px Manrope,sans-serif;letter-spacing:-1px;white-space:nowrap}.brand i{background:var(--brand);color:white;border-radius:12px;width:34px;height:34px;display:grid;place-items:center;font-size:15px}.brand em{font-style:normal;color:var(--brand)}nav{display:flex;gap:27px;font-size:12px;font-weight:700;color:#69717a}nav a:hover{color:var(--brand)}.tools{display:flex;align-items:center;gap:9px}.search{height:41px;width:210px;background:white;border:1px solid var(--line);border-radius:25px;display:flex;align-items:center;padding:0 14px;gap:8px;color:#9298a0}.search input{width:100%;border:0;outline:0;background:transparent;font-size:11px}.icon-btn{width:41px;height:41px;border:1px solid var(--line);border-radius:80%;background:white;display:grid;place-items:center;position:relative}.icon-btn:hover{background:var(--ink);color:white}.count{position:absolute;right:-3px;top:-4px;min-width:18px;height:18px;border-radius:20px;background:var(--brand);color:white;font-size:10px;font-weight:800;display:grid;place-items:center;padding:0 4px}.menu{display:none}
 .hero{padding:32px 0 16px}.hero-panel{min-height:500px;border-radius:28px;overflow:hidden;position:relative;background:#1c3826;display:flex;align-items:center}.hero-panel:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0e1919e8 0%,#0e1919b8 45%,#0e191910 100%),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1800&q=88") center/cover}.hero-copy{position:relative;color:white;padding:65px 7%;max-width:650px}.eyebrow{font-size:10px;font-weight:800;letter-spacing:.17em;text-transform:uppercase;color:#bce8c7}.hero h1{font:800 clamp(42px,6vw,70px)/1.04 Manrope,sans-serif;letter-spacing:-3px;margin:20px 0 16px}.hero h1 span{color:#91d9a5}.hero p{max-width:420px;color:#ffffffc7;font-size:14px;line-height:1.85;margin:0 0 25px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:28px;padding:13px 21px;font-size:11px;font-weight:800;transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{background:var(--brand);color:white}.primary:hover{background:var(--brand2)}.hero-note{font-size:10px;color:#ffffffb5;margin-top:35px}.hero-note strong{color:white}
 .benefits{display:grid;grid-template-columns:repeat(4,1fr);padding:17px 0 25px}.benefit{display:flex;align-items:center;gap:11px;padding:12px 15px;border-right:1px solid var(--line)}.benefit:last-child{border:0}.benefit i{width:39px;height:39px;display:grid;place-items:center;border-radius:14px;background:white;color:var(--brand)}.benefit strong{font-size:11px;display:block}.benefit small{font-size:9px;color:var(--muted)}
 .section{padding:43px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:23px}.kicker{font-size:10px;text-transform:uppercase;letter-spacing:.16em;color:var(--brand);font-weight:800}.section h2{font:800 clamp(25px,3vw,34px)/1.2 Manrope,sans-serif;letter-spacing:-1.2px;margin:7px 0 0}.sub{font-size:11px;color:var(--muted);margin:7px 0 0}.link{font-size:11px;font-weight:800;color:var(--brand);white-space:nowrap}
 .categories{display:grid;grid-template-columns:repeat(6,1fr);gap:13px}.category{border:1px solid var(--line);background:white;border-radius:17px;padding:19px 10px;text-align:center;transition:.22s}.category:hover{transform:translateY(-4px);border-color:#86c99b;box-shadow:var(--shadow)}.category i{width:52px;height:52px;margin:0 auto 10px;border-radius:17px;background:#e7f4e9;color:var(--brand);display:grid;place-items:center;font-size:19px}.category strong{font-size:11px;display:block}.category small{font-size:9px;color:var(--muted)}
 .toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:17px}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:white;border-radius:22px;padding:8px 13px;font-size:10px;font-weight:700;color:#6e747c}.filter.active,.filter:hover{background:var(--ink);border-color:var(--ink);color:white}.sort{border:1px solid var(--line);border-radius:22px;background:white;padding:9px 12px;font-size:10px}
-.products{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.product{background:white;border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.25s;min-width:0}.product:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.photo{height:235px;position:relative;overflow:hidden;background:#efeee9}.photo img{width:100%;height:100%;object-fit:cover;transition:.5s}.product:hover .photo img{transform:scale(1.06)}.tag{position:absolute;top:12px;left:12px;background:white;border-radius:20px;padding:5px 9px;font-size:8px;font-weight:800}.tag.sale{background:var(--brand);color:white}.wish{position:absolute;right:11px;top:11px;width:33px;height:33px;border:0;border-radius:50%;background:#fffffff0;color:#555;display:grid;place-items:center}.wish.on{color:var(--brand)}.info{padding:13px}.cat{font-size:8px;color:#999;text-transform:uppercase;letter-spacing:.13em;font-weight:800}.name{font-size:12px;font-weight:700;margin:5px 0}.rating{font-size:9px;color:#e5a63e}.rating span{color:#999;margin-left:4px}.price-row{display:flex;align-items:center;gap:8px;margin-top:8px}.price{font:800 16px Manrope}.old{font-size:10px;color:#aaa;text-decoration:line-through}.add{width:100%;border:1px solid var(--line);border-radius:9px;background:#f8f7f4;padding:10px;margin-top:11px;font-size:9px;font-weight:800}.add:hover{background:var(--ink);color:white;border-color:var(--ink)}.empty{grid-column:1/-1;text-align:center;padding:45px;background:white;border:1px dashed var(--line);border-radius:16px;color:var(--muted)}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.product{background:white;border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.25s;min-width:0}.product:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.photo{height:235px;position:relative;overflow:hidden;background:#efeee9}.photo img{width:100%;height:100%;object-fit:cover;transition:.5s}.product:hover .photo img{transform:scale(1.06)}.tag{position:absolute;top:12px;left:12px;background:white;border-radius:20px;padding:5px 9px;font-size:8px;font-weight:800}.tag.sale{background:var(--brand);color:white}.wish{position:absolute;right:11px;top:11px;width:33px;height:33px;border:0;border-radius:80%;background:#fffffff0;color:#555;display:grid;place-items:center}.wish.on{color:var(--brand)}.info{padding:13px}.cat{font-size:8px;color:#999;text-transform:uppercase;letter-spacing:.13em;font-weight:800}.name{font-size:12px;font-weight:700;margin:5px 0}.rating{font-size:9px;color:#e5a63e}.rating span{color:#999;margin-left:4px}.price-row{display:flex;align-items:center;gap:8px;margin-top:8px}.price{font:800 16px Manrope}.old{font-size:10px;color:#aaa;text-decoration:line-through}.add{width:100%;border:1px solid var(--line);border-radius:9px;background:#f8f7f4;padding:10px;margin-top:11px;font-size:9px;font-weight:800}.add:hover{background:var(--ink);color:white;border-color:var(--ink)}.empty{grid-column:1/-1;text-align:center;padding:45px;background:white;border:1px dashed var(--line);border-radius:16px;color:var(--muted)}
 .editorial{display:grid;grid-template-columns:1fr 1fr;gap:15px}.editorial-card{height:300px;position:relative;overflow:hidden;border-radius:21px;background:#ddd}.editorial-card img{width:100%;height:100%;object-fit:cover;transition:.5s}.editorial-card:hover img{transform:scale(1.05)}.editorial-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#101918b8,transparent 70%)}.editorial-copy{position:absolute;z-index:1;bottom:23px;left:25px;color:white}.editorial-copy small{font-size:9px;text-transform:uppercase;letter-spacing:.15em;color:#bce8c7;font-weight:800}.editorial-copy h3{font:800 25px Manrope;margin:7px 0}.editorial-copy span{font-size:10px;font-weight:700}
 .deal{background:#e3f1e5;border-radius:23px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;min-height:330px}.deal-copy{padding:38px 8%;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}.deal-copy h2{font:800 clamp(27px,4vw,41px)/1.08 Manrope;letter-spacing:-1.7px;margin:12px 0}.deal-copy p{font-size:11px;color:#646d67;max-width:360px}.deal-price{font:800 22px Manrope;margin:12px 0}.deal-price del{font:500 12px "DM Sans";color:#939b94;margin-left:6px}.timer{display:flex;gap:7px;margin:8px 0 19px}.time{background:white;border-radius:9px;min-width:50px;padding:7px;text-align:center}.time b{font:800 16px Manrope;display:block}.time small{font-size:7px;color:var(--muted);text-transform:uppercase}.deal-photo img{width:100%;height:100%;object-fit:cover}
 .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.review{background:white;border:1px solid var(--line);border-radius:17px;padding:21px}.stars{color:#e5a63e;font-size:11px;letter-spacing:2px}.review blockquote{font-size:11px;line-height:1.8;color:#555e66;margin:12px 0 17px}.person{font-size:10px;font-weight:800}.person small{display:block;font-size:9px;color:var(--muted);font-weight:400}
@@ -61,12 +61,12 @@ html[data-theme="dark"] .toast{background:#f0f2f4;color:#171a20}
 @media(prefers-reduced-motion:reduce){html[data-theme="dark"] *{transition:none!important}}
 
 
-/* 50% welcome-offer popup */
+/* 80% welcome-offer popup */
 .offer-modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:20px;background:#07140dcc;backdrop-filter:blur(7px)}
 .offer-modal.open{display:flex}
 .offer-modal-card{position:relative;width:min(440px,100%);overflow:hidden;border:1px solid #b7f7c566;border-radius:24px;background:linear-gradient(145deg,#102b1b,#1c5633);padding:38px 28px;text-align:center;color:#fff;box-shadow:0 24px 80px #0008;animation:offerPop .28s ease-out}
 @keyframes offerPop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
-.offer-modal-close{position:absolute;top:12px;right:14px;width:34px;height:34px;border:1px solid #ffffff40;border-radius:50%;background:#ffffff14;color:#fff;font-size:20px;line-height:1}
+.offer-modal-close{position:absolute;top:12px;right:14px;width:34px;height:34px;border:1px solid #ffffff40;border-radius:80%;background:#ffffff14;color:#fff;font-size:20px;line-height:1}
 .offer-modal-kicker{font-size:10px;font-weight:800;letter-spacing:.2em;color:#bce8c7}
 .offer-modal-card h2{margin:13px 0 8px;color:#fff;font:800 clamp(40px,9vw,58px)/1 Manrope,sans-serif;letter-spacing:-2px}
 .offer-modal-card h2 span{color:#b7f7c5}
@@ -79,14 +79,14 @@ html[data-theme="dark"] .toast{background:#f0f2f4;color:#171a20}
 </style>
 </head>
 <body>
-<div class="announcement" role="region" aria-label="First order promotion"><span class="offer-kicker">A LITTLE SOMETHING EXTRA FOR YOUR FIRST ORDER</span><strong class="offer-headline">GET <span>50% OFF</span></strong><a class="offer-cta" href="#products">SHOP THE OFFER <i class="fa-solid fa-arrow-right"></i></a><span class="offer-fineprint">Your first Deepthi Stores order · Limited-time welcome offer</span></div>
+<div class="announcement" role="region" aria-label="First order promotion"><span class="offer-kicker">A LITTLE SOMETHING EXTRA FOR YOUR FIRST ORDER</span><strong class="offer-headline">GET <span>80% OFF</span></strong><a class="offer-cta" href="#products">SHOP THE OFFER <i class="fa-solid fa-arrow-right"></i></a><span class="offer-fineprint">Your first Deepthi Stores order · Limited-time welcome offer</span></div>
 
 <div class="offer-modal" id="offerModal" role="dialog" aria-modal="true" aria-labelledby="offerModalTitle" aria-describedby="offerModalDescription">
   <div class="offer-modal-card">
     <button class="offer-modal-close" id="offerModalClose" type="button" aria-label="Close offer popup">&times;</button>
     <span class="offer-modal-kicker">A SPECIAL WELCOME FROM DEEPTHI STORES</span>
-    <h2 id="offerModalTitle">50% <span>OFF</span></h2>
-    <p id="offerModalDescription">Enjoy 50% off and find something lovely for your everyday. Your special offer is waiting!</p>
+    <h2 id="offerModalTitle">80% <span>OFF</span></h2>
+    <p id="offerModalDescription">Enjoy 80% off and find something lovely for your everyday. Your special offer is waiting!</p>
     <a class="offer-modal-action" id="offerModalShop" href="#products">SHOP THE OFFER <i class="fa-solid fa-arrow-right"></i></a>
     <small class="offer-modal-note">Limited-time welcome offer · Terms may apply</small>
   </div>
@@ -125,7 +125,44 @@ let cart=0,filter="All",wishlist=new Set(),toastTimer;
 const grid=document.getElementById("productGrid"),search=document.getElementById("searchInput");
 function toast(message){const el=document.getElementById("toast");el.textContent=message;el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),2200);}
 function renderCategories(){document.getElementById("categoryGrid").innerHTML=categories.map(c=>'<button class="category" data-category="'+c[0]+'"><i class="fa-solid '+c[1]+'"></i><strong>'+c[0]+'</strong><small>'+c[2]+'</small></button>').join("");}
-function renderProducts(){let list=products.filter(p=>(filter==="All"||p.category===filter)&&(p.name+" "+p.category).toLowerCase().includes(search.value.trim().toLowerCase()));const sort=document.getElementById("sortSelect").value;if(sort==="low")list.sort((a,b)=>a.price-b.price);if(sort==="high")list.sort((a,b)=>b.price-a.price);grid.innerHTML=list.length?list.map(p=>'<article class="product"><div class="photo"><img src="'+p.image+'" alt="'+p.name+'" loading="lazy">'+(p.tag?'<span class="tag '+(p.tag==="SALE"?"sale":"")+'">'+p.tag+'</span>':"")+'<button class="wish '+(wishlist.has(p.id)?"on":"")+'" data-wish="'+p.id+'" aria-label="Wishlist '+p.name+'"><i class="'+(wishlist.has(p.id)?"fa-solid":"fa-regular")+' fa-heart"></i></button></div><div class="info"><div class="cat">'+p.category+'</div><div class="name">'+p.name+'</div><div class="rating">★★★★★ <span>'+p.rating+' ('+p.reviews+')</span></div><div class="price-row"><span class="price">$'+p.price+'</span><span class="old">$'+p.old+'</span></div><button class="add" data-add="'+p.id+'">＋ &nbsp; Add to bag</button></div></article>').join(""):'<div class="empty">No finds just yet. Try another search or category.</div>';}
+function renderProducts(){let list=products.filter(p=>(filter==="All"||p.category===filter)&&(p.name+" "+p.category).toLowerCase().includes(search.value.trim().toLowerCase()));const sort=document.getElementById("sortSelect").value;if(sort==="low")list.sort((a,b)=>a.price-b.price);if(sort==="high")list.sort((a,b)=>b.price-a.price);grid.innerHTML=list.length?list.map(p=>{const salePrice=Math.round(p.old*0.20);return '<article class="product"><div class="photo"><img src="'+p.image+'" alt="'+p.name+'" loading="lazy"><span class="tag sale">80% OFF</span><button class="wish '+(wishlist.has(p.id)?"on":"")+'" data-wish="'+p.id+'" aria-label="Wishlist '+p.name+'"><i class="'+(wishlist.has(p.id)?"fa-solid":"fa-regular")+' fa-heart"></i></button></div><div class="info"><div class="cat">'+p.category+'</div><div class="name">'+p.name+'</div><div class="rating">★★★★★ <span>'+p.rating+' ('+p.reviews+')</span></div><div class="price-row"><span class="price">}
+function setFilter(value){filter=value;document.querySelectorAll(".filter").forEach(b=>b.classList.toggle("active",b.dataset.filter===value));renderProducts();}
+function add(id){const p=products.find(x=>x.id===id);if(!p)return;cart++;document.getElementById("cartCount").textContent=cart;toast(p.name+" added to your bag");}
+document.getElementById("categoryGrid").addEventListener("click",e=>{const b=e.target.closest("[data-category]");if(b){setFilter(b.dataset.category);document.getElementById("products").scrollIntoView({behavior:"smooth"});}});
+document.getElementById("filters").addEventListener("click",e=>{const b=e.target.closest("[data-filter]");if(b)setFilter(b.dataset.filter);});
+grid.addEventListener("click",e=>{const a=e.target.closest("[data-add]"),w=e.target.closest("[data-wish]");if(a)add(Number(a.dataset.add));if(w){const id=Number(w.dataset.wish);if(wishlist.has(id))wishlist.delete(id);else wishlist.add(id);renderProducts();toast(wishlist.has(id)?"Saved to your wishlist":"Removed from wishlist");}});
+search.addEventListener("input",renderProducts);const searchBox=search.closest(".search");searchBox.addEventListener("click",()=>{if(window.matchMedia("(max-width: 720px)").matches){searchBox.classList.add("expanded");search.focus();}});search.addEventListener("keydown",e=>{if(e.key==="Escape"){search.value="";searchBox.classList.remove("expanded");search.blur();renderProducts();}});document.addEventListener("click",e=>{if(!searchBox.contains(e.target)&&window.matchMedia("(max-width: 720px)").matches){searchBox.classList.remove("expanded");}});document.getElementById("sortSelect").addEventListener("change",renderProducts);
+document.getElementById("clearFilters").addEventListener("click",()=>{search.value="";setFilter("All");});
+document.getElementById("cartButton").addEventListener("click",()=>toast(cart?"Your bag has "+cart+" item"+(cart===1?"":"s"):"Your bag is waiting for something lovely."));
+document.getElementById("wishlistTop").addEventListener("click",()=>{filter="All";search.value="";const saved=products.filter(p=>wishlist.has(p.id));grid.innerHTML=saved.length?saved.map(p=>'<article class="product"><div class="photo"><img src="'+p.image+'" alt="'+p.name+'"><span class="tag sale">80% OFF</span></div><div class="info"><div class="cat">'+p.category+'</div><div class="name">'+p.name+'</div><div class="price-row"><span class="price">).join(""):'<div class="empty">Your wishlist is ready for its first lovely find.</div>';document.getElementById("products").scrollIntoView({behavior:"smooth"});});
+document.getElementById("dealButton").addEventListener("click",()=>{cart++;document.getElementById("cartCount").textContent=cart;toast("The special deal was added to your bag");});
+document.getElementById("newsletterForm").addEventListener("submit",e=>{e.preventDefault();const email=document.getElementById("newsletterEmail");if(!email.checkValidity()){email.reportValidity();return;}document.getElementById("newsletterMessage").textContent="You're on the list — keep an eye on your inbox!";email.value="";});
+const toggle=document.getElementById("menuToggle"),mobile=document.getElementById("mobileNav");toggle.addEventListener("click",()=>{const open=mobile.classList.toggle("open");toggle.innerHTML='<i class="fa-solid '+(open?"fa-xmark":"fa-bars")+'"></i>';});mobile.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{mobile.classList.remove("open");toggle.innerHTML='<i class="fa-solid fa-bars"></i>';}));
+let seconds=24*60*60;function tick(){document.getElementById("hours").textContent=String(Math.floor(seconds/3600)).padStart(2,"0");document.getElementById("minutes").textContent=String(Math.floor(seconds%3600/60)).padStart(2,"0");document.getElementById("seconds").textContent=String(seconds%60).padStart(2,"0");if(seconds>0)seconds--;}tick();setInterval(tick,1000);
+
+// Theme switcher: remember the visitor's choice and fall back to system preference.
+const themeToggle=document.getElementById("themeToggle");
+const savedTheme=localStorage.getItem("nexusshop-theme");
+const initialTheme=savedTheme||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
+function applyTheme(theme){document.documentElement.dataset.theme=theme;const dark=theme==="dark";themeToggle.innerHTML='<i class="fa-solid '+(dark?"fa-sun":"fa-moon")+'"></i>';themeToggle.setAttribute("aria-label",dark?"Switch to light theme":"Switch to dark theme");themeToggle.title=dark?"Switch to light theme":"Switch to dark theme";document.querySelector('meta[name="theme-color"]').content=dark?"#101b14":"#f3f8f3";}
+applyTheme(initialTheme);
+themeToggle.addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";applyTheme(next);localStorage.setItem("nexusshop-theme",next);});
+
+// Show the 80% welcome offer once per browser session.
+const offerModal=document.getElementById("offerModal");
+const offerModalClose=document.getElementById("offerModalClose");
+function closeOfferModal(){offerModal.classList.remove("open");document.body.style.overflow="";}
+function openOfferModal(){offerModal.classList.add("open");document.body.style.overflow="hidden";offerModalClose.focus();}
+if(!sessionStorage.getItem("deepthi-offer-seen")){setTimeout(()=>{openOfferModal();sessionStorage.setItem("deepthi-offer-seen","true");},900);}
+offerModalClose.addEventListener("click",closeOfferModal);
+offerModal.addEventListener("click",e=>{if(e.target===offerModal)closeOfferModal();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&offerModal.classList.contains("open"))closeOfferModal();});
+document.getElementById("offerModalShop").addEventListener("click",closeOfferModal);
+
+document.getElementById("year").textContent=new Date().getFullYear();renderCategories();renderProducts();
+</script>
+</body></html>
++salePrice+'</span><span class="old">}
 function setFilter(value){filter=value;document.querySelectorAll(".filter").forEach(b=>b.classList.toggle("active",b.dataset.filter===value));renderProducts();}
 function add(id){const p=products.find(x=>x.id===id);if(!p)return;cart++;document.getElementById("cartCount").textContent=cart;toast(p.name+" added to your bag");}
 document.getElementById("categoryGrid").addEventListener("click",e=>{const b=e.target.closest("[data-category]");if(b){setFilter(b.dataset.category);document.getElementById("products").scrollIntoView({behavior:"smooth"});}});
@@ -148,7 +185,248 @@ function applyTheme(theme){document.documentElement.dataset.theme=theme;const da
 applyTheme(initialTheme);
 themeToggle.addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";applyTheme(next);localStorage.setItem("nexusshop-theme",next);});
 
-// Show the 50% welcome offer once per browser session.
+// Show the 80% welcome offer once per browser session.
+const offerModal=document.getElementById("offerModal");
+const offerModalClose=document.getElementById("offerModalClose");
+function closeOfferModal(){offerModal.classList.remove("open");document.body.style.overflow="";}
+function openOfferModal(){offerModal.classList.add("open");document.body.style.overflow="hidden";offerModalClose.focus();}
+if(!sessionStorage.getItem("deepthi-offer-seen")){setTimeout(()=>{openOfferModal();sessionStorage.setItem("deepthi-offer-seen","true");},900);}
+offerModalClose.addEventListener("click",closeOfferModal);
+offerModal.addEventListener("click",e=>{if(e.target===offerModal)closeOfferModal();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&offerModal.classList.contains("open"))closeOfferModal();});
+document.getElementById("offerModalShop").addEventListener("click",closeOfferModal);
+
+document.getElementById("year").textContent=new Date().getFullYear();renderCategories();renderProducts();
+</script>
+</body></html>
++p.old+'</span></div><button class="add" data-add="'+p.id+'">＋ &nbsp; Add to bag</button></div></article>';}).join(""):'<div class="empty">No finds just yet. Try another search or category.</div>';}
+function setFilter(value){filter=value;document.querySelectorAll(".filter").forEach(b=>b.classList.toggle("active",b.dataset.filter===value));renderProducts();}
+function add(id){const p=products.find(x=>x.id===id);if(!p)return;cart++;document.getElementById("cartCount").textContent=cart;toast(p.name+" added to your bag");}
+document.getElementById("categoryGrid").addEventListener("click",e=>{const b=e.target.closest("[data-category]");if(b){setFilter(b.dataset.category);document.getElementById("products").scrollIntoView({behavior:"smooth"});}});
+document.getElementById("filters").addEventListener("click",e=>{const b=e.target.closest("[data-filter]");if(b)setFilter(b.dataset.filter);});
+grid.addEventListener("click",e=>{const a=e.target.closest("[data-add]"),w=e.target.closest("[data-wish]");if(a)add(Number(a.dataset.add));if(w){const id=Number(w.dataset.wish);if(wishlist.has(id))wishlist.delete(id);else wishlist.add(id);renderProducts();toast(wishlist.has(id)?"Saved to your wishlist":"Removed from wishlist");}});
+search.addEventListener("input",renderProducts);const searchBox=search.closest(".search");searchBox.addEventListener("click",()=>{if(window.matchMedia("(max-width: 720px)").matches){searchBox.classList.add("expanded");search.focus();}});search.addEventListener("keydown",e=>{if(e.key==="Escape"){search.value="";searchBox.classList.remove("expanded");search.blur();renderProducts();}});document.addEventListener("click",e=>{if(!searchBox.contains(e.target)&&window.matchMedia("(max-width: 720px)").matches){searchBox.classList.remove("expanded");}});document.getElementById("sortSelect").addEventListener("change",renderProducts);
+document.getElementById("clearFilters").addEventListener("click",()=>{search.value="";setFilter("All");});
+document.getElementById("cartButton").addEventListener("click",()=>toast(cart?"Your bag has "+cart+" item"+(cart===1?"":"s"):"Your bag is waiting for something lovely."));
+document.getElementById("wishlistTop").addEventListener("click",()=>{filter="All";search.value="";const saved=products.filter(p=>wishlist.has(p.id));grid.innerHTML=saved.length?saved.map(p=>'<article class="product"><div class="photo"><img src="'+p.image+'" alt="'+p.name+'"></div><div class="info"><div class="cat">'+p.category+'</div><div class="name">'+p.name+'</div><div class="price">$'+p.price+'</div></div></article>').join(""):'<div class="empty">Your wishlist is ready for its first lovely find.</div>';document.getElementById("products").scrollIntoView({behavior:"smooth"});});
+document.getElementById("dealButton").addEventListener("click",()=>{cart++;document.getElementById("cartCount").textContent=cart;toast("The special deal was added to your bag");});
+document.getElementById("newsletterForm").addEventListener("submit",e=>{e.preventDefault();const email=document.getElementById("newsletterEmail");if(!email.checkValidity()){email.reportValidity();return;}document.getElementById("newsletterMessage").textContent="You're on the list — keep an eye on your inbox!";email.value="";});
+const toggle=document.getElementById("menuToggle"),mobile=document.getElementById("mobileNav");toggle.addEventListener("click",()=>{const open=mobile.classList.toggle("open");toggle.innerHTML='<i class="fa-solid '+(open?"fa-xmark":"fa-bars")+'"></i>';});mobile.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{mobile.classList.remove("open");toggle.innerHTML='<i class="fa-solid fa-bars"></i>';}));
+let seconds=24*60*60;function tick(){document.getElementById("hours").textContent=String(Math.floor(seconds/3600)).padStart(2,"0");document.getElementById("minutes").textContent=String(Math.floor(seconds%3600/60)).padStart(2,"0");document.getElementById("seconds").textContent=String(seconds%60).padStart(2,"0");if(seconds>0)seconds--;}tick();setInterval(tick,1000);
+
+// Theme switcher: remember the visitor's choice and fall back to system preference.
+const themeToggle=document.getElementById("themeToggle");
+const savedTheme=localStorage.getItem("nexusshop-theme");
+const initialTheme=savedTheme||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
+function applyTheme(theme){document.documentElement.dataset.theme=theme;const dark=theme==="dark";themeToggle.innerHTML='<i class="fa-solid '+(dark?"fa-sun":"fa-moon")+'"></i>';themeToggle.setAttribute("aria-label",dark?"Switch to light theme":"Switch to dark theme");themeToggle.title=dark?"Switch to light theme":"Switch to dark theme";document.querySelector('meta[name="theme-color"]').content=dark?"#101b14":"#f3f8f3";}
+applyTheme(initialTheme);
+themeToggle.addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";applyTheme(next);localStorage.setItem("nexusshop-theme",next);});
+
+// Show the 80% welcome offer once per browser session.
+const offerModal=document.getElementById("offerModal");
+const offerModalClose=document.getElementById("offerModalClose");
+function closeOfferModal(){offerModal.classList.remove("open");document.body.style.overflow="";}
+function openOfferModal(){offerModal.classList.add("open");document.body.style.overflow="hidden";offerModalClose.focus();}
+if(!sessionStorage.getItem("deepthi-offer-seen")){setTimeout(()=>{openOfferModal();sessionStorage.setItem("deepthi-offer-seen","true");},900);}
+offerModalClose.addEventListener("click",closeOfferModal);
+offerModal.addEventListener("click",e=>{if(e.target===offerModal)closeOfferModal();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&offerModal.classList.contains("open"))closeOfferModal();});
+document.getElementById("offerModalShop").addEventListener("click",closeOfferModal);
+
+document.getElementById("year").textContent=new Date().getFullYear();renderCategories();renderProducts();
+</script>
+</body></html>
++Math.round(p.old*0.20)+'</span><span class="old">).join(""):'<div class="empty">Your wishlist is ready for its first lovely find.</div>';document.getElementById("products").scrollIntoView({behavior:"smooth"});});
+document.getElementById("dealButton").addEventListener("click",()=>{cart++;document.getElementById("cartCount").textContent=cart;toast("The special deal was added to your bag");});
+document.getElementById("newsletterForm").addEventListener("submit",e=>{e.preventDefault();const email=document.getElementById("newsletterEmail");if(!email.checkValidity()){email.reportValidity();return;}document.getElementById("newsletterMessage").textContent="You're on the list — keep an eye on your inbox!";email.value="";});
+const toggle=document.getElementById("menuToggle"),mobile=document.getElementById("mobileNav");toggle.addEventListener("click",()=>{const open=mobile.classList.toggle("open");toggle.innerHTML='<i class="fa-solid '+(open?"fa-xmark":"fa-bars")+'"></i>';});mobile.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{mobile.classList.remove("open");toggle.innerHTML='<i class="fa-solid fa-bars"></i>';}));
+let seconds=24*60*60;function tick(){document.getElementById("hours").textContent=String(Math.floor(seconds/3600)).padStart(2,"0");document.getElementById("minutes").textContent=String(Math.floor(seconds%3600/60)).padStart(2,"0");document.getElementById("seconds").textContent=String(seconds%60).padStart(2,"0");if(seconds>0)seconds--;}tick();setInterval(tick,1000);
+
+// Theme switcher: remember the visitor's choice and fall back to system preference.
+const themeToggle=document.getElementById("themeToggle");
+const savedTheme=localStorage.getItem("nexusshop-theme");
+const initialTheme=savedTheme||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
+function applyTheme(theme){document.documentElement.dataset.theme=theme;const dark=theme==="dark";themeToggle.innerHTML='<i class="fa-solid '+(dark?"fa-sun":"fa-moon")+'"></i>';themeToggle.setAttribute("aria-label",dark?"Switch to light theme":"Switch to dark theme");themeToggle.title=dark?"Switch to light theme":"Switch to dark theme";document.querySelector('meta[name="theme-color"]').content=dark?"#101b14":"#f3f8f3";}
+applyTheme(initialTheme);
+themeToggle.addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";applyTheme(next);localStorage.setItem("nexusshop-theme",next);});
+
+// Show the 80% welcome offer once per browser session.
+const offerModal=document.getElementById("offerModal");
+const offerModalClose=document.getElementById("offerModalClose");
+function closeOfferModal(){offerModal.classList.remove("open");document.body.style.overflow="";}
+function openOfferModal(){offerModal.classList.add("open");document.body.style.overflow="hidden";offerModalClose.focus();}
+if(!sessionStorage.getItem("deepthi-offer-seen")){setTimeout(()=>{openOfferModal();sessionStorage.setItem("deepthi-offer-seen","true");},900);}
+offerModalClose.addEventListener("click",closeOfferModal);
+offerModal.addEventListener("click",e=>{if(e.target===offerModal)closeOfferModal();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&offerModal.classList.contains("open"))closeOfferModal();});
+document.getElementById("offerModalShop").addEventListener("click",closeOfferModal);
+
+document.getElementById("year").textContent=new Date().getFullYear();renderCategories();renderProducts();
+</script>
+</body></html>
++salePrice+'</span><span class="old">}
+function setFilter(value){filter=value;document.querySelectorAll(".filter").forEach(b=>b.classList.toggle("active",b.dataset.filter===value));renderProducts();}
+function add(id){const p=products.find(x=>x.id===id);if(!p)return;cart++;document.getElementById("cartCount").textContent=cart;toast(p.name+" added to your bag");}
+document.getElementById("categoryGrid").addEventListener("click",e=>{const b=e.target.closest("[data-category]");if(b){setFilter(b.dataset.category);document.getElementById("products").scrollIntoView({behavior:"smooth"});}});
+document.getElementById("filters").addEventListener("click",e=>{const b=e.target.closest("[data-filter]");if(b)setFilter(b.dataset.filter);});
+grid.addEventListener("click",e=>{const a=e.target.closest("[data-add]"),w=e.target.closest("[data-wish]");if(a)add(Number(a.dataset.add));if(w){const id=Number(w.dataset.wish);if(wishlist.has(id))wishlist.delete(id);else wishlist.add(id);renderProducts();toast(wishlist.has(id)?"Saved to your wishlist":"Removed from wishlist");}});
+search.addEventListener("input",renderProducts);const searchBox=search.closest(".search");searchBox.addEventListener("click",()=>{if(window.matchMedia("(max-width: 720px)").matches){searchBox.classList.add("expanded");search.focus();}});search.addEventListener("keydown",e=>{if(e.key==="Escape"){search.value="";searchBox.classList.remove("expanded");search.blur();renderProducts();}});document.addEventListener("click",e=>{if(!searchBox.contains(e.target)&&window.matchMedia("(max-width: 720px)").matches){searchBox.classList.remove("expanded");}});document.getElementById("sortSelect").addEventListener("change",renderProducts);
+document.getElementById("clearFilters").addEventListener("click",()=>{search.value="";setFilter("All");});
+document.getElementById("cartButton").addEventListener("click",()=>toast(cart?"Your bag has "+cart+" item"+(cart===1?"":"s"):"Your bag is waiting for something lovely."));
+document.getElementById("wishlistTop").addEventListener("click",()=>{filter="All";search.value="";const saved=products.filter(p=>wishlist.has(p.id));grid.innerHTML=saved.length?saved.map(p=>'<article class="product"><div class="photo"><img src="'+p.image+'" alt="'+p.name+'"></div><div class="info"><div class="cat">'+p.category+'</div><div class="name">'+p.name+'</div><div class="price">$'+p.price+'</div></div></article>').join(""):'<div class="empty">Your wishlist is ready for its first lovely find.</div>';document.getElementById("products").scrollIntoView({behavior:"smooth"});});
+document.getElementById("dealButton").addEventListener("click",()=>{cart++;document.getElementById("cartCount").textContent=cart;toast("The special deal was added to your bag");});
+document.getElementById("newsletterForm").addEventListener("submit",e=>{e.preventDefault();const email=document.getElementById("newsletterEmail");if(!email.checkValidity()){email.reportValidity();return;}document.getElementById("newsletterMessage").textContent="You're on the list — keep an eye on your inbox!";email.value="";});
+const toggle=document.getElementById("menuToggle"),mobile=document.getElementById("mobileNav");toggle.addEventListener("click",()=>{const open=mobile.classList.toggle("open");toggle.innerHTML='<i class="fa-solid '+(open?"fa-xmark":"fa-bars")+'"></i>';});mobile.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{mobile.classList.remove("open");toggle.innerHTML='<i class="fa-solid fa-bars"></i>';}));
+let seconds=24*60*60;function tick(){document.getElementById("hours").textContent=String(Math.floor(seconds/3600)).padStart(2,"0");document.getElementById("minutes").textContent=String(Math.floor(seconds%3600/60)).padStart(2,"0");document.getElementById("seconds").textContent=String(seconds%60).padStart(2,"0");if(seconds>0)seconds--;}tick();setInterval(tick,1000);
+
+// Theme switcher: remember the visitor's choice and fall back to system preference.
+const themeToggle=document.getElementById("themeToggle");
+const savedTheme=localStorage.getItem("nexusshop-theme");
+const initialTheme=savedTheme||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
+function applyTheme(theme){document.documentElement.dataset.theme=theme;const dark=theme==="dark";themeToggle.innerHTML='<i class="fa-solid '+(dark?"fa-sun":"fa-moon")+'"></i>';themeToggle.setAttribute("aria-label",dark?"Switch to light theme":"Switch to dark theme");themeToggle.title=dark?"Switch to light theme":"Switch to dark theme";document.querySelector('meta[name="theme-color"]').content=dark?"#101b14":"#f3f8f3";}
+applyTheme(initialTheme);
+themeToggle.addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";applyTheme(next);localStorage.setItem("nexusshop-theme",next);});
+
+// Show the 80% welcome offer once per browser session.
+const offerModal=document.getElementById("offerModal");
+const offerModalClose=document.getElementById("offerModalClose");
+function closeOfferModal(){offerModal.classList.remove("open");document.body.style.overflow="";}
+function openOfferModal(){offerModal.classList.add("open");document.body.style.overflow="hidden";offerModalClose.focus();}
+if(!sessionStorage.getItem("deepthi-offer-seen")){setTimeout(()=>{openOfferModal();sessionStorage.setItem("deepthi-offer-seen","true");},900);}
+offerModalClose.addEventListener("click",closeOfferModal);
+offerModal.addEventListener("click",e=>{if(e.target===offerModal)closeOfferModal();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&offerModal.classList.contains("open"))closeOfferModal();});
+document.getElementById("offerModalShop").addEventListener("click",closeOfferModal);
+
+document.getElementById("year").textContent=new Date().getFullYear();renderCategories();renderProducts();
+</script>
+</body></html>
++p.old+'</span></div><button class="add" data-add="'+p.id+'">＋ &nbsp; Add to bag</button></div></article>';}).join(""):'<div class="empty">No finds just yet. Try another search or category.</div>';}
+function setFilter(value){filter=value;document.querySelectorAll(".filter").forEach(b=>b.classList.toggle("active",b.dataset.filter===value));renderProducts();}
+function add(id){const p=products.find(x=>x.id===id);if(!p)return;cart++;document.getElementById("cartCount").textContent=cart;toast(p.name+" added to your bag");}
+document.getElementById("categoryGrid").addEventListener("click",e=>{const b=e.target.closest("[data-category]");if(b){setFilter(b.dataset.category);document.getElementById("products").scrollIntoView({behavior:"smooth"});}});
+document.getElementById("filters").addEventListener("click",e=>{const b=e.target.closest("[data-filter]");if(b)setFilter(b.dataset.filter);});
+grid.addEventListener("click",e=>{const a=e.target.closest("[data-add]"),w=e.target.closest("[data-wish]");if(a)add(Number(a.dataset.add));if(w){const id=Number(w.dataset.wish);if(wishlist.has(id))wishlist.delete(id);else wishlist.add(id);renderProducts();toast(wishlist.has(id)?"Saved to your wishlist":"Removed from wishlist");}});
+search.addEventListener("input",renderProducts);const searchBox=search.closest(".search");searchBox.addEventListener("click",()=>{if(window.matchMedia("(max-width: 720px)").matches){searchBox.classList.add("expanded");search.focus();}});search.addEventListener("keydown",e=>{if(e.key==="Escape"){search.value="";searchBox.classList.remove("expanded");search.blur();renderProducts();}});document.addEventListener("click",e=>{if(!searchBox.contains(e.target)&&window.matchMedia("(max-width: 720px)").matches){searchBox.classList.remove("expanded");}});document.getElementById("sortSelect").addEventListener("change",renderProducts);
+document.getElementById("clearFilters").addEventListener("click",()=>{search.value="";setFilter("All");});
+document.getElementById("cartButton").addEventListener("click",()=>toast(cart?"Your bag has "+cart+" item"+(cart===1?"":"s"):"Your bag is waiting for something lovely."));
+document.getElementById("wishlistTop").addEventListener("click",()=>{filter="All";search.value="";const saved=products.filter(p=>wishlist.has(p.id));grid.innerHTML=saved.length?saved.map(p=>'<article class="product"><div class="photo"><img src="'+p.image+'" alt="'+p.name+'"></div><div class="info"><div class="cat">'+p.category+'</div><div class="name">'+p.name+'</div><div class="price">$'+p.price+'</div></div></article>').join(""):'<div class="empty">Your wishlist is ready for its first lovely find.</div>';document.getElementById("products").scrollIntoView({behavior:"smooth"});});
+document.getElementById("dealButton").addEventListener("click",()=>{cart++;document.getElementById("cartCount").textContent=cart;toast("The special deal was added to your bag");});
+document.getElementById("newsletterForm").addEventListener("submit",e=>{e.preventDefault();const email=document.getElementById("newsletterEmail");if(!email.checkValidity()){email.reportValidity();return;}document.getElementById("newsletterMessage").textContent="You're on the list — keep an eye on your inbox!";email.value="";});
+const toggle=document.getElementById("menuToggle"),mobile=document.getElementById("mobileNav");toggle.addEventListener("click",()=>{const open=mobile.classList.toggle("open");toggle.innerHTML='<i class="fa-solid '+(open?"fa-xmark":"fa-bars")+'"></i>';});mobile.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{mobile.classList.remove("open");toggle.innerHTML='<i class="fa-solid fa-bars"></i>';}));
+let seconds=24*60*60;function tick(){document.getElementById("hours").textContent=String(Math.floor(seconds/3600)).padStart(2,"0");document.getElementById("minutes").textContent=String(Math.floor(seconds%3600/60)).padStart(2,"0");document.getElementById("seconds").textContent=String(seconds%60).padStart(2,"0");if(seconds>0)seconds--;}tick();setInterval(tick,1000);
+
+// Theme switcher: remember the visitor's choice and fall back to system preference.
+const themeToggle=document.getElementById("themeToggle");
+const savedTheme=localStorage.getItem("nexusshop-theme");
+const initialTheme=savedTheme||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
+function applyTheme(theme){document.documentElement.dataset.theme=theme;const dark=theme==="dark";themeToggle.innerHTML='<i class="fa-solid '+(dark?"fa-sun":"fa-moon")+'"></i>';themeToggle.setAttribute("aria-label",dark?"Switch to light theme":"Switch to dark theme");themeToggle.title=dark?"Switch to light theme":"Switch to dark theme";document.querySelector('meta[name="theme-color"]').content=dark?"#101b14":"#f3f8f3";}
+applyTheme(initialTheme);
+themeToggle.addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";applyTheme(next);localStorage.setItem("nexusshop-theme",next);});
+
+// Show the 80% welcome offer once per browser session.
+const offerModal=document.getElementById("offerModal");
+const offerModalClose=document.getElementById("offerModalClose");
+function closeOfferModal(){offerModal.classList.remove("open");document.body.style.overflow="";}
+function openOfferModal(){offerModal.classList.add("open");document.body.style.overflow="hidden";offerModalClose.focus();}
+if(!sessionStorage.getItem("deepthi-offer-seen")){setTimeout(()=>{openOfferModal();sessionStorage.setItem("deepthi-offer-seen","true");},900);}
+offerModalClose.addEventListener("click",closeOfferModal);
+offerModal.addEventListener("click",e=>{if(e.target===offerModal)closeOfferModal();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&offerModal.classList.contains("open"))closeOfferModal();});
+document.getElementById("offerModalShop").addEventListener("click",closeOfferModal);
+
+document.getElementById("year").textContent=new Date().getFullYear();renderCategories();renderProducts();
+</script>
+</body></html>
++p.old+'</span></div></div></article>').join(""):'<div class="empty">Your wishlist is ready for its first lovely find.</div>';document.getElementById("products").scrollIntoView({behavior:"smooth"});});
+document.getElementById("dealButton").addEventListener("click",()=>{cart++;document.getElementById("cartCount").textContent=cart;toast("The special deal was added to your bag");});
+document.getElementById("newsletterForm").addEventListener("submit",e=>{e.preventDefault();const email=document.getElementById("newsletterEmail");if(!email.checkValidity()){email.reportValidity();return;}document.getElementById("newsletterMessage").textContent="You're on the list — keep an eye on your inbox!";email.value="";});
+const toggle=document.getElementById("menuToggle"),mobile=document.getElementById("mobileNav");toggle.addEventListener("click",()=>{const open=mobile.classList.toggle("open");toggle.innerHTML='<i class="fa-solid '+(open?"fa-xmark":"fa-bars")+'"></i>';});mobile.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{mobile.classList.remove("open");toggle.innerHTML='<i class="fa-solid fa-bars"></i>';}));
+let seconds=24*60*60;function tick(){document.getElementById("hours").textContent=String(Math.floor(seconds/3600)).padStart(2,"0");document.getElementById("minutes").textContent=String(Math.floor(seconds%3600/60)).padStart(2,"0");document.getElementById("seconds").textContent=String(seconds%60).padStart(2,"0");if(seconds>0)seconds--;}tick();setInterval(tick,1000);
+
+// Theme switcher: remember the visitor's choice and fall back to system preference.
+const themeToggle=document.getElementById("themeToggle");
+const savedTheme=localStorage.getItem("nexusshop-theme");
+const initialTheme=savedTheme||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
+function applyTheme(theme){document.documentElement.dataset.theme=theme;const dark=theme==="dark";themeToggle.innerHTML='<i class="fa-solid '+(dark?"fa-sun":"fa-moon")+'"></i>';themeToggle.setAttribute("aria-label",dark?"Switch to light theme":"Switch to dark theme");themeToggle.title=dark?"Switch to light theme":"Switch to dark theme";document.querySelector('meta[name="theme-color"]').content=dark?"#101b14":"#f3f8f3";}
+applyTheme(initialTheme);
+themeToggle.addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";applyTheme(next);localStorage.setItem("nexusshop-theme",next);});
+
+// Show the 80% welcome offer once per browser session.
+const offerModal=document.getElementById("offerModal");
+const offerModalClose=document.getElementById("offerModalClose");
+function closeOfferModal(){offerModal.classList.remove("open");document.body.style.overflow="";}
+function openOfferModal(){offerModal.classList.add("open");document.body.style.overflow="hidden";offerModalClose.focus();}
+if(!sessionStorage.getItem("deepthi-offer-seen")){setTimeout(()=>{openOfferModal();sessionStorage.setItem("deepthi-offer-seen","true");},900);}
+offerModalClose.addEventListener("click",closeOfferModal);
+offerModal.addEventListener("click",e=>{if(e.target===offerModal)closeOfferModal();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&offerModal.classList.contains("open"))closeOfferModal();});
+document.getElementById("offerModalShop").addEventListener("click",closeOfferModal);
+
+document.getElementById("year").textContent=new Date().getFullYear();renderCategories();renderProducts();
+</script>
+</body></html>
++salePrice+'</span><span class="old">}
+function setFilter(value){filter=value;document.querySelectorAll(".filter").forEach(b=>b.classList.toggle("active",b.dataset.filter===value));renderProducts();}
+function add(id){const p=products.find(x=>x.id===id);if(!p)return;cart++;document.getElementById("cartCount").textContent=cart;toast(p.name+" added to your bag");}
+document.getElementById("categoryGrid").addEventListener("click",e=>{const b=e.target.closest("[data-category]");if(b){setFilter(b.dataset.category);document.getElementById("products").scrollIntoView({behavior:"smooth"});}});
+document.getElementById("filters").addEventListener("click",e=>{const b=e.target.closest("[data-filter]");if(b)setFilter(b.dataset.filter);});
+grid.addEventListener("click",e=>{const a=e.target.closest("[data-add]"),w=e.target.closest("[data-wish]");if(a)add(Number(a.dataset.add));if(w){const id=Number(w.dataset.wish);if(wishlist.has(id))wishlist.delete(id);else wishlist.add(id);renderProducts();toast(wishlist.has(id)?"Saved to your wishlist":"Removed from wishlist");}});
+search.addEventListener("input",renderProducts);const searchBox=search.closest(".search");searchBox.addEventListener("click",()=>{if(window.matchMedia("(max-width: 720px)").matches){searchBox.classList.add("expanded");search.focus();}});search.addEventListener("keydown",e=>{if(e.key==="Escape"){search.value="";searchBox.classList.remove("expanded");search.blur();renderProducts();}});document.addEventListener("click",e=>{if(!searchBox.contains(e.target)&&window.matchMedia("(max-width: 720px)").matches){searchBox.classList.remove("expanded");}});document.getElementById("sortSelect").addEventListener("change",renderProducts);
+document.getElementById("clearFilters").addEventListener("click",()=>{search.value="";setFilter("All");});
+document.getElementById("cartButton").addEventListener("click",()=>toast(cart?"Your bag has "+cart+" item"+(cart===1?"":"s"):"Your bag is waiting for something lovely."));
+document.getElementById("wishlistTop").addEventListener("click",()=>{filter="All";search.value="";const saved=products.filter(p=>wishlist.has(p.id));grid.innerHTML=saved.length?saved.map(p=>'<article class="product"><div class="photo"><img src="'+p.image+'" alt="'+p.name+'"></div><div class="info"><div class="cat">'+p.category+'</div><div class="name">'+p.name+'</div><div class="price">$'+p.price+'</div></div></article>').join(""):'<div class="empty">Your wishlist is ready for its first lovely find.</div>';document.getElementById("products").scrollIntoView({behavior:"smooth"});});
+document.getElementById("dealButton").addEventListener("click",()=>{cart++;document.getElementById("cartCount").textContent=cart;toast("The special deal was added to your bag");});
+document.getElementById("newsletterForm").addEventListener("submit",e=>{e.preventDefault();const email=document.getElementById("newsletterEmail");if(!email.checkValidity()){email.reportValidity();return;}document.getElementById("newsletterMessage").textContent="You're on the list — keep an eye on your inbox!";email.value="";});
+const toggle=document.getElementById("menuToggle"),mobile=document.getElementById("mobileNav");toggle.addEventListener("click",()=>{const open=mobile.classList.toggle("open");toggle.innerHTML='<i class="fa-solid '+(open?"fa-xmark":"fa-bars")+'"></i>';});mobile.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{mobile.classList.remove("open");toggle.innerHTML='<i class="fa-solid fa-bars"></i>';}));
+let seconds=24*60*60;function tick(){document.getElementById("hours").textContent=String(Math.floor(seconds/3600)).padStart(2,"0");document.getElementById("minutes").textContent=String(Math.floor(seconds%3600/60)).padStart(2,"0");document.getElementById("seconds").textContent=String(seconds%60).padStart(2,"0");if(seconds>0)seconds--;}tick();setInterval(tick,1000);
+
+// Theme switcher: remember the visitor's choice and fall back to system preference.
+const themeToggle=document.getElementById("themeToggle");
+const savedTheme=localStorage.getItem("nexusshop-theme");
+const initialTheme=savedTheme||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
+function applyTheme(theme){document.documentElement.dataset.theme=theme;const dark=theme==="dark";themeToggle.innerHTML='<i class="fa-solid '+(dark?"fa-sun":"fa-moon")+'"></i>';themeToggle.setAttribute("aria-label",dark?"Switch to light theme":"Switch to dark theme");themeToggle.title=dark?"Switch to light theme":"Switch to dark theme";document.querySelector('meta[name="theme-color"]').content=dark?"#101b14":"#f3f8f3";}
+applyTheme(initialTheme);
+themeToggle.addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";applyTheme(next);localStorage.setItem("nexusshop-theme",next);});
+
+// Show the 80% welcome offer once per browser session.
+const offerModal=document.getElementById("offerModal");
+const offerModalClose=document.getElementById("offerModalClose");
+function closeOfferModal(){offerModal.classList.remove("open");document.body.style.overflow="";}
+function openOfferModal(){offerModal.classList.add("open");document.body.style.overflow="hidden";offerModalClose.focus();}
+if(!sessionStorage.getItem("deepthi-offer-seen")){setTimeout(()=>{openOfferModal();sessionStorage.setItem("deepthi-offer-seen","true");},900);}
+offerModalClose.addEventListener("click",closeOfferModal);
+offerModal.addEventListener("click",e=>{if(e.target===offerModal)closeOfferModal();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&offerModal.classList.contains("open"))closeOfferModal();});
+document.getElementById("offerModalShop").addEventListener("click",closeOfferModal);
+
+document.getElementById("year").textContent=new Date().getFullYear();renderCategories();renderProducts();
+</script>
+</body></html>
++p.old+'</span></div><button class="add" data-add="'+p.id+'">＋ &nbsp; Add to bag</button></div></article>';}).join(""):'<div class="empty">No finds just yet. Try another search or category.</div>';}
+function setFilter(value){filter=value;document.querySelectorAll(".filter").forEach(b=>b.classList.toggle("active",b.dataset.filter===value));renderProducts();}
+function add(id){const p=products.find(x=>x.id===id);if(!p)return;cart++;document.getElementById("cartCount").textContent=cart;toast(p.name+" added to your bag");}
+document.getElementById("categoryGrid").addEventListener("click",e=>{const b=e.target.closest("[data-category]");if(b){setFilter(b.dataset.category);document.getElementById("products").scrollIntoView({behavior:"smooth"});}});
+document.getElementById("filters").addEventListener("click",e=>{const b=e.target.closest("[data-filter]");if(b)setFilter(b.dataset.filter);});
+grid.addEventListener("click",e=>{const a=e.target.closest("[data-add]"),w=e.target.closest("[data-wish]");if(a)add(Number(a.dataset.add));if(w){const id=Number(w.dataset.wish);if(wishlist.has(id))wishlist.delete(id);else wishlist.add(id);renderProducts();toast(wishlist.has(id)?"Saved to your wishlist":"Removed from wishlist");}});
+search.addEventListener("input",renderProducts);const searchBox=search.closest(".search");searchBox.addEventListener("click",()=>{if(window.matchMedia("(max-width: 720px)").matches){searchBox.classList.add("expanded");search.focus();}});search.addEventListener("keydown",e=>{if(e.key==="Escape"){search.value="";searchBox.classList.remove("expanded");search.blur();renderProducts();}});document.addEventListener("click",e=>{if(!searchBox.contains(e.target)&&window.matchMedia("(max-width: 720px)").matches){searchBox.classList.remove("expanded");}});document.getElementById("sortSelect").addEventListener("change",renderProducts);
+document.getElementById("clearFilters").addEventListener("click",()=>{search.value="";setFilter("All");});
+document.getElementById("cartButton").addEventListener("click",()=>toast(cart?"Your bag has "+cart+" item"+(cart===1?"":"s"):"Your bag is waiting for something lovely."));
+document.getElementById("wishlistTop").addEventListener("click",()=>{filter="All";search.value="";const saved=products.filter(p=>wishlist.has(p.id));grid.innerHTML=saved.length?saved.map(p=>'<article class="product"><div class="photo"><img src="'+p.image+'" alt="'+p.name+'"></div><div class="info"><div class="cat">'+p.category+'</div><div class="name">'+p.name+'</div><div class="price">$'+p.price+'</div></div></article>').join(""):'<div class="empty">Your wishlist is ready for its first lovely find.</div>';document.getElementById("products").scrollIntoView({behavior:"smooth"});});
+document.getElementById("dealButton").addEventListener("click",()=>{cart++;document.getElementById("cartCount").textContent=cart;toast("The special deal was added to your bag");});
+document.getElementById("newsletterForm").addEventListener("submit",e=>{e.preventDefault();const email=document.getElementById("newsletterEmail");if(!email.checkValidity()){email.reportValidity();return;}document.getElementById("newsletterMessage").textContent="You're on the list — keep an eye on your inbox!";email.value="";});
+const toggle=document.getElementById("menuToggle"),mobile=document.getElementById("mobileNav");toggle.addEventListener("click",()=>{const open=mobile.classList.toggle("open");toggle.innerHTML='<i class="fa-solid '+(open?"fa-xmark":"fa-bars")+'"></i>';});mobile.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{mobile.classList.remove("open");toggle.innerHTML='<i class="fa-solid fa-bars"></i>';}));
+let seconds=24*60*60;function tick(){document.getElementById("hours").textContent=String(Math.floor(seconds/3600)).padStart(2,"0");document.getElementById("minutes").textContent=String(Math.floor(seconds%3600/60)).padStart(2,"0");document.getElementById("seconds").textContent=String(seconds%60).padStart(2,"0");if(seconds>0)seconds--;}tick();setInterval(tick,1000);
+
+// Theme switcher: remember the visitor's choice and fall back to system preference.
+const themeToggle=document.getElementById("themeToggle");
+const savedTheme=localStorage.getItem("nexusshop-theme");
+const initialTheme=savedTheme||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
+function applyTheme(theme){document.documentElement.dataset.theme=theme;const dark=theme==="dark";themeToggle.innerHTML='<i class="fa-solid '+(dark?"fa-sun":"fa-moon")+'"></i>';themeToggle.setAttribute("aria-label",dark?"Switch to light theme":"Switch to dark theme");themeToggle.title=dark?"Switch to light theme":"Switch to dark theme";document.querySelector('meta[name="theme-color"]').content=dark?"#101b14":"#f3f8f3";}
+applyTheme(initialTheme);
+themeToggle.addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";applyTheme(next);localStorage.setItem("nexusshop-theme",next);});
+
+// Show the 80% welcome offer once per browser session.
 const offerModal=document.getElementById("offerModal");
 const offerModalClose=document.getElementById("offerModalClose");
 function closeOfferModal(){offerModal.classList.remove("open");document.body.style.overflow="";}
