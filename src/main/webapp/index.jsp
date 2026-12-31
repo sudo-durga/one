@@ -60,10 +60,38 @@ html[data-theme="dark"] .icon-btn:hover{background:var(--brand);color:#171a20}
 html[data-theme="dark"] .toast{background:#f0f2f4;color:#171a20}
 @media(prefers-reduced-motion:reduce){html[data-theme="dark"] *{transition:none!important}}
 
+
+/* 50% welcome-offer popup */
+.offer-modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:20px;background:#07140dcc;backdrop-filter:blur(7px)}
+.offer-modal.open{display:flex}
+.offer-modal-card{position:relative;width:min(440px,100%);overflow:hidden;border:1px solid #b7f7c566;border-radius:24px;background:linear-gradient(145deg,#102b1b,#1c5633);padding:38px 28px;text-align:center;color:#fff;box-shadow:0 24px 80px #0008;animation:offerPop .28s ease-out}
+@keyframes offerPop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+.offer-modal-close{position:absolute;top:12px;right:14px;width:34px;height:34px;border:1px solid #ffffff40;border-radius:50%;background:#ffffff14;color:#fff;font-size:20px;line-height:1}
+.offer-modal-kicker{font-size:10px;font-weight:800;letter-spacing:.2em;color:#bce8c7}
+.offer-modal-card h2{margin:13px 0 8px;color:#fff;font:800 clamp(40px,9vw,58px)/1 Manrope,sans-serif;letter-spacing:-2px}
+.offer-modal-card h2 span{color:#b7f7c5}
+.offer-modal-card p{margin:0 auto 22px;max-width:300px;color:#ffffffc9;font-size:13px}
+.offer-modal-action{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:24px;background:#2fa65b;padding:12px 20px;color:#fff;font-size:11px;font-weight:800}
+.offer-modal-action:hover{background:#218447}
+.offer-modal-note{display:block;margin-top:15px;color:#ffffffa8;font-size:9px}
+@media(prefers-reduced-motion:reduce){.offer-modal-card{animation:none}}
+
 </style>
 </head>
 <body>
-<div class="announcement" role="region" aria-label="First order promotion"><span class="offer-kicker">A LITTLE SOMETHING EXTRA FOR YOUR FIRST ORDER</span><strong class="offer-headline">GET <span>70% OFF</span></strong><a class="offer-cta" href="#products">SHOP THE OFFER <i class="fa-solid fa-arrow-right"></i></a><span class="offer-fineprint">Your first Deepthi Stores order · Limited-time welcome offer</span></div>
+<div class="announcement" role="region" aria-label="First order promotion"><span class="offer-kicker">A LITTLE SOMETHING EXTRA FOR YOUR FIRST ORDER</span><strong class="offer-headline">GET <span>50% OFF</span></strong><a class="offer-cta" href="#products">SHOP THE OFFER <i class="fa-solid fa-arrow-right"></i></a><span class="offer-fineprint">Your first Deepthi Stores order · Limited-time welcome offer</span></div>
+
+<div class="offer-modal" id="offerModal" role="dialog" aria-modal="true" aria-labelledby="offerModalTitle" aria-describedby="offerModalDescription">
+  <div class="offer-modal-card">
+    <button class="offer-modal-close" id="offerModalClose" type="button" aria-label="Close offer popup">&times;</button>
+    <span class="offer-modal-kicker">A SPECIAL WELCOME FROM DEEPTHI STORES</span>
+    <h2 id="offerModalTitle">50% <span>OFF</span></h2>
+    <p id="offerModalDescription">Enjoy 50% off and find something lovely for your everyday. Your special offer is waiting!</p>
+    <a class="offer-modal-action" id="offerModalShop" href="#products">SHOP THE OFFER <i class="fa-solid fa-arrow-right"></i></a>
+    <small class="offer-modal-note">Limited-time welcome offer · Terms may apply</small>
+  </div>
+</div>
+
 <header><div class="container header">
 <button class="icon-btn menu" id="menuToggle" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
 <a class="brand" href="#top"><i class="fa-solid fa-n"></i><span>Deepthi<em>Stores.</em></span></a>
@@ -119,6 +147,18 @@ const initialTheme=savedTheme||(window.matchMedia("(prefers-color-scheme: dark)"
 function applyTheme(theme){document.documentElement.dataset.theme=theme;const dark=theme==="dark";themeToggle.innerHTML='<i class="fa-solid '+(dark?"fa-sun":"fa-moon")+'"></i>';themeToggle.setAttribute("aria-label",dark?"Switch to light theme":"Switch to dark theme");themeToggle.title=dark?"Switch to light theme":"Switch to dark theme";document.querySelector('meta[name="theme-color"]').content=dark?"#101b14":"#f3f8f3";}
 applyTheme(initialTheme);
 themeToggle.addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";applyTheme(next);localStorage.setItem("nexusshop-theme",next);});
+
+// Show the 50% welcome offer once per browser session.
+const offerModal=document.getElementById("offerModal");
+const offerModalClose=document.getElementById("offerModalClose");
+function closeOfferModal(){offerModal.classList.remove("open");document.body.style.overflow="";}
+function openOfferModal(){offerModal.classList.add("open");document.body.style.overflow="hidden";offerModalClose.focus();}
+if(!sessionStorage.getItem("deepthi-offer-seen")){setTimeout(()=>{openOfferModal();sessionStorage.setItem("deepthi-offer-seen","true");},900);}
+offerModalClose.addEventListener("click",closeOfferModal);
+offerModal.addEventListener("click",e=>{if(e.target===offerModal)closeOfferModal();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&offerModal.classList.contains("open"))closeOfferModal();});
+document.getElementById("offerModalShop").addEventListener("click",closeOfferModal);
+
 document.getElementById("year").textContent=new Date().getFullYear();renderCategories();renderProducts();
 </script>
 </body></html>
